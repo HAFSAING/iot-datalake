@@ -1,0 +1,10 @@
+paho-mqtt>=2.0
+minio
+pandas
+pyarrow
+s3fs
+matplotlib
+jupyter
+ipykernel
+streamlit
+plotly

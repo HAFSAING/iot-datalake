@@ -1,0 +1,32 @@
+# Environnement Python
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets et configuration locale
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Donnees locales (les donnees vivent dans MinIO, pas dans le depot)
+data/
+*.parquet
+*.jsonl
+*.csv
+
+# Journaux et fichiers temporaires
+*.log
+*.tmp
+
+# Editeurs et systemes
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
